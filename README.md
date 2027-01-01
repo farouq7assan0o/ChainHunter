@@ -156,7 +156,7 @@ Profiled and optimised against that 10M-event lake (same results at every step; 
 | | First version | Now |
 |---|---|---|
 | Rules falling back to Python / skipped | 22 / 6 | **0 / 0**: all 2,400 run inside DuckDB |
-| Detection | 985 s (~10k events/s) | **~600–670 s** single process · **394 s (~25k events/s) with `--workers 4`** |
+| Detection | 985 s (~10k events/s) | **~600-670 s** single process · **394 s (~25k events/s) with `--workers 4`** |
 | Correlation | 61 s | **2.4 s** |
 | Columns per fetched row | 389 | **61** (full width only for 50 keyword-rule rows) |
 
